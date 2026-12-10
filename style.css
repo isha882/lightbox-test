@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Ink:wght@100..900&display=swap');
 
 * {
-  margin: 1px;
-  padding: 3px;
+  margin: 1%;
+  padding: 1px;
 }
 
 body {
-  background-color: rgb(14, 54, 78);
+  background-color: rgb(78, 14, 51);
   color: aliceblue;
   font-family: "Bitcount Ink", cursive;
 }
@@ -17,7 +17,7 @@ img {
 
 /* Class Selectors */
 .home-header {
-  color: deepskyblue;
+  color: rgb(255, 0, 4);
   text-align: center;
   padding: 20px 0;
   border-bottom: 2px solid white;
@@ -39,7 +39,7 @@ img {
 .card {
   max-width: 220px;
   width: 100%;
-  background-color: deepskyblue;
+  background-color: rgb(255, 221, 0);
   padding-bottom: 12px;
   position: relative;
 }
