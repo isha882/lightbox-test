@@ -50,6 +50,7 @@ img {
   padding-bottom: 12px;
   position: relative;
   color: rgb(250, 181, 101);
+  box-shadow: -20px -13px 32px #0000008a;
 }
 
 .card
