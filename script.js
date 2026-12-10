@@ -1,63 +1,77 @@
 const images = [
     {
-        src : "https://images.pexels.com/photos/30716179/pexels-photo-30716179.jpeg",
-        title : "A view of a city",
-        tag : "Landscape"
+        src : "https://www.paris-arc-de-triomphe.fr/var/cmn_inter/storage/images/_aliases/article_vignette_webp/2/0/1/9/120389102-1-fre-FR/08054bffdf83-Arc-de-triompche-cote-nord-est-800x800.webp.webp",
+        title : "Arc de Triomphe",
+        tag : "Place 1"
     },
     {
-        src : "https://images.pexels.com/photos/41037311/pexels-photo-41037311.jpeg?_gl=1*1ort2t9*_ga*MTI2MzYzMzk1NS4xNzk2MTE2NDEx*_ga_8JE65Q40S6*czE3OTY3NDI1MzAkbzIkZzEkdDE3OTY3NDI3MDMkajUyJGwwJGgw",
-        title : "Autumn Forest Foliage",
-        tag : "Nature"
+        src : "https://www.petitfute.com/medias/professionnel/233627/premium/originale/023691-paris-la-basilique-du-sacre-coeur-de-montmartre.jpg",
+        title : "sacré-Cœur Basilica",
+        tag : "Place 2"
     },
     {
-        src : "https://images.pexels.com/photos/16744351/pexels-photo-16744351.jpeg",
-        title : "Wooden Forest Footbridge",
-        tag : "Nature"
+        src : "https://s3.travel-cdn.net/pictures/22891/raw_edited.jpg?rev=7",
+        title : "louvre Museum",
+        tag : "Place 3"
     },
     {
-        src : "https://images.pexels.com/photos/41054672/pexels-photo-41054672.jpeg?_gl=1*ojptbd*_ga*MTI2MzYzMzk1NS4xNzk2MTE2NDEx*_ga_8JE65Q40S6*czE3OTY3NDI1MzAkbzIkZzEkdDE3OTY3NDI4MTAkajQ0JGwwJGgw",
-        title : "Dachshund in Autumn Leaves</h3>",
-        tag : "Animals"
+        src : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScC840iCWVQh7_EyIjuWhLR0oQRZoqn9LFvBREOdkEjQ&s=10",
+        title : "notre-Dame de Paris",
+        tag : "Place 4"
     },
     {
-        src : "https://images.pexels.com/photos/40611619/pexels-photo-40611619.jpeg",
-        title : "Vibrant Street Market",
-        tag : "Travel"
+        src : "https://hips.hearstapps.com/hmg-prod/images/gettyimages-1443023318-659d5cc42bafd.jpg?crop=0.5328094302554027xw:1xh;center,top",
+        title : "Rue Cremix",
+        tag : "Place 5"
     },
     {
-        src : "https://images.pexels.com/photos/35434882/pexels-photo-35434882.jpeg",
-        title : "Christmas Market Carousel",
-        tag : "Holiday"
+        src : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9-vbJV0lpSElfAS7Jh1uFXR4rh9ejIpoNUV3uOmCWTxWtSC1mr2C-zsu_&s=10",
+        title : "Petit Palais",
+        tag : "Place 6"
     },
     {
-        src : "https://images.pexels.com/photos/34358547/pexels-photo-34358547.jpeg",
-        title : "Rustic Red Barn Window",
-        tag : "Architecture"
+        src : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNg3CXGIcHPl850sreP6RDiRj4AR9bf2o7kYlzlJcRfLljtz8zNfrKQ4&s=10",
+        title : "Medicini Palace",
+        tag : "Place 7"
     },
     {
-        src : "https://images.pexels.com/photos/40843027/pexels-photo-40843027.jpeg",
-        title : "Bee on Lavender Blooms",
-        tag : "Wildlife"
+        src : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgACwmB9qqCsVqYHdAIcAiZRbM5WqL35NpL0E74QVPFl55W93JRBV2svA&s=10",
+        title : "tuleries Garden",
+        tag : "Place 8"
     },
     {
-        src : "https://images.pexels.com/photos/34850172/pexels-photo-34850172.jpeg",
-        title : "Aerial Marshland Patterns",
-        tag : "Landscape"
+        src : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkIrRgp3Z3w4RpKyn1cYteE6ahcgRlxmM7RIFqxPX_2g&s=10",
+        title : "opera garnier",
+        tag : "Place 9"
     },
     {
-        src : "https://images.pexels.com/photos/39549733/pexels-photo-39549733.jpeg",
-        title : "Rain-Kissed Red Apples",
-        tag : "Nature"
+        src : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXqw-dB2WzzKIjzuBbN73cNv5_XxBECc4qWHds4LCK8A&s=10",
+        title : "Hotel de ville",
+        tag : "Place 10"
     }
 ]
 
-console.log(images)
-document.querySelector(".filter-container").innerHTML = `
-    <article class="card">
-    <img
-        src = "${images[5].src}"
-        alt = "A view of a city"
+// document.querySelector(".filter-container").innerHTML = `
+    // <article class="card">
+    // <img
+        // src = "${images[1].src}"
+        // alt = "A garden"
+        // />
+        // <h3 class="card-title">${images[5].title}</h3>
+        // <span class="card-tag">${images[5].tag}</span>
+    // </article>
+    // `
+
+images.forEach((image) => {
+    document.querySelector(".filter-container").innerHTML += `
+    <article class = "card">
+        <img
+            src = "${image.src}"
+            alt = "A garden"
         />
-        <h3 class="card-title">${images[5].title}</h3>
-        <span class="card-tag">${images[5].tag}</span>
+        ${image.title}
+            <h3 class="card-title">${image.title}</h3>
+        <span class="card-tag">${image.tag}</span>
     </article>
+    `
+});

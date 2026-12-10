@@ -14,12 +14,16 @@ body {
 }
 
 img {
-  max-width: 100%;
+    max-width: 100%;
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  display: block;
 }
 
 /* Class Selectors */
 .home-header {
-  Background-color: rgb(78, 14, 51);
+  Background-color: rgb(149, 70, 116);
   color: rgb(248, 172, 126);
   text-align: center;
   padding: 35px 20px;
@@ -33,7 +37,7 @@ img {
   font-family: "Bebas Neue", cursive;
   font-size: 30px;
   font-weight: 700;
-  color: rgb(81, 4, 51);
+  color: rgb(158, 10, 101);
 }
 
 .filter-container {
@@ -57,7 +61,7 @@ img {
 {
   max-width: 220px;
   width: 100%;
-  background-color: rgb(114, 48, 92);
+  background-color: rgb(36, 0, 28);
   padding: 5px;
   border: 3px solid rgb(234, 7, 128);
   box-sizing: border-box;
@@ -78,7 +82,7 @@ img {
 
 .card:hover {
   color: rgb(250, 181, 101);
-  scale: 1.8;
+  scale: 1.1;
   text-align: center;
   transition: all 800ms ease-in-out;
 }
