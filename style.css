@@ -3,6 +3,7 @@
 * {
   margin: 0px;
   padding: 0px;
+  Box-sizing: border-box;
 }
 
 body {
