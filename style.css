@@ -44,7 +44,11 @@ img {
   position: relative;
 }
 
-.card .card-title,
+.card .card-title{
+    font-family: "Bitcount Grid Double", cursive;
+  font-size: 18px;
+  font-weight: 700;
+},
 .card .card-tag {
   opacity: 0;
   position: absolute;
