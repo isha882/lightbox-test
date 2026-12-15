@@ -23,7 +23,7 @@ img {
 
 /* Class Selectors */
 .home-header {
-  Background-color: rgb(149, 70, 116);
+  Background-color: rgb(34, 0, 0);
   color: rgb(248, 172, 126);
   text-align: center;
   padding: 35px 20px;
@@ -37,7 +37,7 @@ img {
   font-family: "Bebas Neue", cursive;
   font-size: 30px;
   font-weight: 700;
-  color: rgb(158, 10, 101);
+  color: rgb(72, 1, 1);
 }
 
 .filter-container {
@@ -63,7 +63,7 @@ img {
   width: 100%;
   background-color: rgb(36, 0, 28);
   padding: 5px;
-  border: 3px solid rgb(234, 7, 128);
+  border: 3px solid rgb(222, 187, 70);
   box-sizing: border-box;
 } 
 

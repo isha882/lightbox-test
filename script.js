@@ -74,4 +74,12 @@ images.forEach((image) => {
         <span class="card-tag">${image.tag}</span>
     </article>
     `
-});
+})
+
+// select and add event listener ("click") to the first article
+const firstArticle = document.querySelector("article");
+firstArticle.addEventListener("click", (event) => {
+    console.log(event.target);
+// event is what happends on the page("click"), target is what element was clicked on
+// event can be called whatever you want, but target is always target
+}); 
